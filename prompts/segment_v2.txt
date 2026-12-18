@@ -1,0 +1,10 @@
+Segment statistics (computed with pandas, aggregates only):
+{AGGREGATES_JSON}
+
+Return JSON with exactly these keys:
+{
+  "persona_name": "short behaviour-based name",
+  "persona": "3-4 sentences describing this segment's behaviour and motivation, using the numbers above. Mention the most common category and the average orders and spend.",
+  "offers": ["campaign offer 1 (must be tied to the most common category)", "campaign offer 2 (must be a loyalty, reactivation or reward idea suited to the recency number)"],
+  "sms": "promotional SMS, max 160 characters, name the offer plainly, no deadline wording"
+}
