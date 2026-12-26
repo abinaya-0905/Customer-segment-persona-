@@ -8,4 +8,4 @@ AI output must be checked. The app checks the reply format and retries once if i
 
 Something I found difficult: filling the prompt file correctly, with each output in the right place and the Markdown showing properly.
 
-Next, I would compare two prompt versions on real outputs and see which is better.
+Next, I would run each prompt version several times, because one run per version is not enough to say which is better.
