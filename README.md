@@ -55,10 +55,10 @@ Every prompt is logged to `logs/prompt_log.jsonl` (and shown in the app under "P
 No customer rows or IDs. Test 9 and 10 in `test-log.md` verify this.
 
 ## Test results
-See `test-log.md`. Offline tests: **18/18 PASS** (`python tests/run_tests.py`). Live Groq tests L1-L5: _fill in after running with your key._
+See `test-log.md`. Offline tests: 18/18 PASS (`python tests/run_tests.py`). Live Groq tests: L1, L2, L4 and L5 passed; L3 failed with prompt v1 (At Risk SMS said "this week" with no time limit in the offer).
 
 ## Improvement and re-test
-ONE change: prompt v1 -> v2 (offer 1 tied to top category, offer 2 tied to recency, SMS names the offer plainly). _Result: fill in honestly from your re-test (helped / no change / worse)._
+ONE change: prompt v1 -> v2 (offer 1 tied to top category, offer 2 tied to recency, SMS names the offer plainly). Result: helped slightly. L1-L4 passed in v2, but the second offers became less varied, and one Lost SMS left out the ₹500 minimum.
 
 ## Responsible AI checks
 - System prompt forbids gender, religion, region, caste, language stereotypes; city tier is treated as an access signal only.
