@@ -27,8 +27,8 @@ Here's a starter persona you can adapt. I don't know what you sell yet, so treat
 - **How to keep her:** Offer early access or a loyalty perk, ask for her feedback and act on it.
 
 What does your business sell, and what have you noticed about the people who keep coming back? With that, I can replace the guesses with a persona that fits them.
-**After output:
-****Persona: The Frequent Loyalist**
+**After output:**
+**Persona: The Frequent Loyalist**
 
 This customer shops often and recently, averaging 20.9 orders and ₹33,858 in spend per year, with 19 days since the last purchase. Champions make up 25.5% of customers (62 people) but contribute 64.9% of total spend, so retaining them is a high priority. Their most common top categories are Electronics (27% of the group), Books (23%) and Groceries (16%), so messaging should reflect each customer's own top category rather than assume one shared interest.
 
@@ -46,6 +46,7 @@ This is under 160 characters with the placeholders as written. Check the length 
 **Score:** before 2/5, after 5/5
 
 **What improved:** After adding data, the AI used real numbers instead of guessing and also wrote an SMS.
+Note: the "after" prompt was run with the Champions segment statistics, so its output describes Champions.
 
 ## 2. Promotional SMS
 
@@ -57,8 +58,8 @@ Write an SMS for a sale.
 ```
 Write a friendly SMS, max 160 characters, offering 10% off books to repeat customers. No deadlines, stock claims or words like "hurry". Give 2 options with character counts.
 ```
-**Before output:
-**SALE ALERT! Get up to [X]% OFF at [Store Name], [start date] to [end date] only. Hurry, limited stock! Shop now: [link] T&C apply. Reply STOP to opt out. Fill in the bracketed details with your store name, discount, dates and link. If you're sending it in bulk in India, the sender ID and message template usually need to be registered under TRAI's DLT system first.
+**Before output:**
+SALE ALERT! Get up to [X]% OFF at [Store Name], [start date] to [end date] only. Hurry, limited stock! Shop now: [link] T&C apply. Reply STOP to opt out. Fill in the bracketed details with your store name, discount, dates and link. If you're sending it in bulk in India, the sender ID and message template usually need to be registered under TRAI's DLT system first.
 
 **After output:** 
 **Option 1** (91 characters)
