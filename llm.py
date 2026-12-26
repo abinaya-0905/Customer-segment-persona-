@@ -30,7 +30,8 @@ def build_messages(agg, df, version=None):
     return [{"role": "system", "content": system}, {"role": "user", "content": user}]
 
 
-def log_prompt(segment, messages, model, version, log_file=LOG_FILE):
+def log_prompt(segment, messages, model, version, log_file=None):
+    log_file = log_file or LOG_FILE  # read at call time, so tests can redirect it
     log_file.parent.mkdir(exist_ok=True)
     rec = {"ts": time.strftime("%Y-%m-%d %H:%M:%S"), "segment": segment, "model": model,
            "prompt_version": version or PROMPT_VERSION, "messages": messages}

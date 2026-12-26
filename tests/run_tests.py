@@ -74,7 +74,6 @@ def t18():  # mocked LLM: bad first answer then good -> retry works
                     R.calls += 1
                     c = "garbage" if R.calls == 1 else GOOD
                     return type("o", (), {"choices": [type("c", (), {"message": type("m", (), {"content": c})()})()]})()
-    res, _ = llm.generate_persona(R, next(iter(aggs.values())), scored, log_file=None) if False else (None, None)
     import tempfile, pathlib
     llm.LOG_FILE = pathlib.Path(tempfile.mkdtemp()) / "l.jsonl"
     res, _ = llm.generate_persona(R, next(iter(aggs.values())), scored)
