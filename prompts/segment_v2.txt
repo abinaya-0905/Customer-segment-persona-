@@ -8,3 +8,5 @@ Return JSON with exactly these keys:
   "offers": ["campaign offer 1 (must be tied to the most common category)", "campaign offer 2 (must be a loyalty, reactivation or reward idea suited to the recency number)"],
   "sms": "promotional SMS, max 160 characters, name the offer plainly, no deadline wording"
 }
+
+category_mix_pct is the share of customers whose top category it is, not a share of spend.
