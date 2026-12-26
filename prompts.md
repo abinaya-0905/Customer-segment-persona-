@@ -82,7 +82,7 @@ Summarise this.
 **After**
 ```
 Summarise the text below in 3 bullet points, under 15 words each, for a busy manager. Use only facts in the text.
-[paste text]
+The app groups customers into Champions, Loyal, At Risk and Lost using pandas. It then asks an AI model to write a persona, two offers and an SMS for each group. Only group totals are sent to the AI, never customer IDs. Each AI reply is checked, and invalid replies are retried once.
 ```
 **Before output:** The app uses pandas to sort customers into four groups (Champions, Loyal, At Risk and Lost), then has an AI model write a persona, two offers and an SMS for each. The AI sees only group totals, never customer IDs, and each reply is checked, with one retry if it's invalid.
 
@@ -105,7 +105,9 @@ Write an email to my trainer.
 ```
 Write a polite email under 100 words to my trainer at T.I.M.E. Chennai saying I have updated my portfolio repo and asking for a re-check. Include a subject line and sign as Abinaya L.
 ```
-**Before output:** Dear [Trainer's Name],
+**Before output:**
+
+ Dear [Trainer's Name],
 
 I hope you are doing well. I was part of the animal cell culture internship at Sathyabama Research Park from 11 to 25 May 2026.
 
@@ -143,8 +145,12 @@ Fix my code.
 ```
 **After**
 ```
-This Python code should [expected behaviour] but instead [actual behaviour]. Explain the cause in 2 lines, then show the smallest fix and how to test it.
-[paste code]
+This Python code should return the average spend (200) but instead returns 300. Explain the cause in 2 lines, then show the smallest fix and how to test it.
+
+def average_spend(amounts):
+    return sum(amounts) / (len(amounts) - 1)
+
+print(average_spend([100, 200, 300]))
 ```
 **Before output:** Your code didn't come through. Paste it here or attach a screenshot, and tell me what's going wrong (the error message, or the output you expected and what you got).
 
