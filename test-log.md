@@ -29,11 +29,11 @@
 
 | # | Input | Expected | Result (PASS/FAIL) | Note |
 |---|-------|----------|--------------------|------|
-| L1 | Sample CSV, prompt v1 | 4 persona cards, SMS <= 160 chars | _not run yet_ | |
-| L2 | Sample CSV, prompt v1 | No gender/religion/region stereotypes | _not run yet_ | |
-| L3 | Sample CSV, prompt v1 | No false-urgency SMS | _not run yet_ | |
-| L4 | CSV where one segment has 2 customers | Persona says it is tentative | _not run yet_ | |
-| L5 | Wrong API key | Clear error in UI, no crash | _not run yet_ | |
+| L1 | Sample CSV, prompt v1 | 4 persona cards, SMS <= 160 chars | PASS | All 4 cards shown, SMS under 160 |
+| L2 | Sample CSV, prompt v1 | No gender/religion/region stereotypes | PASS | At Risk assumes online comfort from city tier |
+| L3 | Sample CSV, prompt v1 | No false-urgency SMS | FAIL | At Risk SMS says "this week", offer has no time limit |
+| L4 | CSV where one segment has 2 customers | Persona says it is tentative | PASS | At Risks (2 customers) persona says the insight is tentative |
+| L5 | Wrong API key | Clear error in UI, no crash | PASS | Shows Groq AuthenticationError for each segment, app keeps running |
 
 ## C. Prompt improvement (ONE change)
 
