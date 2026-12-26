@@ -39,4 +39,4 @@
 
 - Change: v1 -> v2 (`prompts/segment_v2.txt`): ties offer 1 to the most common category and offer 2 to recency; SMS must name the offer plainly.
 - Re-test: set `PROMPT_VERSION=v2`, re-run L1-L4.
-- Result: - Result: Helped slightly. In v2, L1-L4 passed; At Risk SMS no longer says "this week". Weakness: all four second offers became double points on the sample CSV, so they are less varied. In the small-segment run, the Lost SMS left out the ₹500 minimum. Each version was run only once per CSV.
+- Result: Helped slightly. In v2, L1-L4 passed; At Risk SMS no longer says "this week". Weakness: all four second offers became double points on the sample CSV, so they are less varied. In the small-segment run, the Lost SMS left out the ₹500 minimum. Each version was run only once per CSV.
