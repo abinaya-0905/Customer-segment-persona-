@@ -1,9 +1,11 @@
-# Reflection (draft: rewrite in your own words)
+# Reflection
 
-I built a Customer Segment Persona Builder using pandas, Streamlit and Groq. The main idea I took from it is to let code do the calculations and let AI do the writing. Sending only segment totals to the model protects customer details.
+I built a Customer Segment Persona Builder using pandas, Streamlit and Groq. I learned that code should do the calculations and AI should do the writing. The AI gets only group totals, so customer details stay private.
 
-AI output cannot be trusted without checks. The app therefore checks for valid JSON, exactly two offers, a short SMS and no false urgency, and retries once if a check fails. A code review also found a logging bug in code that had passing tests, so passing tests do not prove everything works.
+I also learned that a clear prompt gives a better answer. "Fix my code" only made the AI ask for the code, but giving the code and expected result got a fix.
 
-Something I found difficult: ______
+AI output must be checked. The app checks the reply format and retries once if it is wrong.
 
-Next, I would compare the two prompt versions on real outputs and record which one is better.
+Something I found difficult: filling the prompt file correctly, with each output in the right place and the Markdown showing properly.
+
+Next, I would compare two prompt versions on real outputs and see which is better.
