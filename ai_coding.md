@@ -16,3 +16,4 @@ def log_prompt(segment, messages, model, version, log_file=None):
     log_file.parent.mkdir(exist_ok=True)
 ```
 **Check:** change `llm.LOG_FILE`, call `log_prompt`, and confirm the new file gets the line.
+**Result:** ran the check after the fix; the new file was created (True).
